@@ -1,1 +1,1 @@
-Se agregan "requisitos específicos" al documento IEEE830
+Se agrega contenido Product backlog al documento IEEE830
