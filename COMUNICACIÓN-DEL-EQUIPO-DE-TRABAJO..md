@@ -1,0 +1,1 @@
+El equipo mantiene comunicación e interacción diaria a través de grupo conformado en Whatsapp. Allí se intercambian ideas, propuestas, se comparte información, se brinda ayuda y soporte a otros integrantes(cuando es necesario)en cuanto a ciertas actividades de trabajo, se organizan las "Dailys",entre otras tareas.
