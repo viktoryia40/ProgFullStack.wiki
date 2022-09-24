@@ -1,0 +1,3 @@
+- Se designaron nuevas tareas.
+- Se contribuyo en el apoyo a los compañeros.
+- Se trataron temas sobre la creación de la pagina 
