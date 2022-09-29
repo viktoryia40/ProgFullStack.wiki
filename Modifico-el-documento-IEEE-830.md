@@ -1,0 +1,1 @@
+Modifico el punto referido al alcance, y agrego historias de usuario (US14 a US18).
