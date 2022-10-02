@@ -1,0 +1,1 @@
+Se cambiaron y agregaron cosas en el apartado de **restricciones** del documento.
