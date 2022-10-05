@@ -1,2 +1,3 @@
 
-![MascotAR](https://user-images.githubusercontent.com/69012047/194136077-3cc245bf-07c3-418d-b9f9-7258fc85e405.png)
+
+![MascotAR (1)](https://user-images.githubusercontent.com/69012047/194140438-370ef75f-c0fd-4f82-b941-2673679fcf2d.png)
