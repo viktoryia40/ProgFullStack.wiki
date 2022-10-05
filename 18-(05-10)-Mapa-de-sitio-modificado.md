@@ -1,1 +1,2 @@
-[MascotAR (1).pdf](https://github.com/viktoryia40/ProgFullStack/files/9717242/MascotAR.1.pdf)
+
+![MascotAR](https://user-images.githubusercontent.com/69012047/194136077-3cc245bf-07c3-418d-b9f9-7258fc85e405.png)
