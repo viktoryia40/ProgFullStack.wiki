@@ -1,0 +1,1 @@
+Reunión grupal por Meet donde se trataron los siguientes temas: Sprint 1, Asignación de tareas, puesta en común de dudas e inquietudes sobre el abordaje del mismo. 
