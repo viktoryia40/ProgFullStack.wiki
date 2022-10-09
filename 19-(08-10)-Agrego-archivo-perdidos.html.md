@@ -1,0 +1,1 @@
+Agrego archivo perdidos.html y los estilos correspondientes al mismo en el archivo estilos.css
