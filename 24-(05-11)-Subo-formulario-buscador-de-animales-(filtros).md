@@ -1,0 +1,1 @@
+Se agrega el formulario de filtros a la páginas de perdidos.html y encontrados.html
