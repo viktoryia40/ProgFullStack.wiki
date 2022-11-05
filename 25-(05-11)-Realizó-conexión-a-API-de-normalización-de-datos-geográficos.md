@@ -1,0 +1,1 @@
+Para obtener los nombres de provincias y departamentos de la República Argentina.
