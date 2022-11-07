@@ -1,0 +1,1 @@
+Se realizan validaciones en Javascript para que el formulario no se envie por defecto sin estar completos todos los campos oligatorios.
