@@ -1,0 +1,1 @@
+Se sube formulario de registro de mascotas, con validaciones en Javascript para que se envíe el formulario sólo si los campos obligatorios están completos
