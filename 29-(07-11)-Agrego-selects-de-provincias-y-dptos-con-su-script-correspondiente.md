@@ -1,0 +1,1 @@
+Se agrega dicho contenido a las páginas de registro de mascotas, finalización de compra, y registro de usuarios.
