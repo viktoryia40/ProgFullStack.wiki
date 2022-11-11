@@ -1,0 +1,1 @@
+Se agregan funciones para obtener el historial de movimientos del CRUD. Se agregan las tablas necesarias a la base de datos.
