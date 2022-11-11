@@ -1,0 +1,2 @@
+- Se contrato hosting en la empresa HOSRENTABLE. 
+-El dominio también se contrato ó en la misma empresa. 
